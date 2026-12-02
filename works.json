@@ -3,14 +3,14 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "articles": [
     {
       "title": "软件测试入门 | 一个功能从提测到上线，测试到底在做什么",
       "url": "https://blog.csdn.net/2601_96964027/article/details/171555190",
       "date": "2026-11-28",
       "excerpt": "本文系统讲解测试流程的落地应用，强调流程不是形式主义，而是通过七步闭环（需求评审、提测、冒烟、执行用例、提交缺陷、回归验证、验收上线）确保每一步有明确产出物，如疑问清单、提测单、缺陷单、测试报告等，实现可追溯、可复盘。指出新手常见误区：范围",
-      "views": 80,
+      "views": 81,
       "diggs": 1,
       "collects": 3,
       "comments": 0
@@ -20,7 +20,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/171197239",
       "date": "2026-11-22",
       "excerpt": "等价类划分是测试用例设计的基础方法，通过将输入数据分为有效与无效等价类，实现高效覆盖。以密码输入框为例，根据长度（6-16位）和字符类型（仅字母数字）规则，划分为5个等价类，每类选一条代表数据测试。该方法避免重复测试，确保边界与异常场景不遗",
-      "views": 314,
+      "views": 315,
       "diggs": 2,
       "collects": 5,
       "comments": 0
@@ -80,7 +80,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166833982",
       "date": "2026-09-30",
       "excerpt": "本文系统讲解了Python异常处理的核心概念与实践。通过try-except捕获运行时错误（如ValueError、ZeroDivisionError），避免程序崩溃，提升健壮性。结合else（无错时执行）和finally（无论是否出错都执",
-      "views": 167,
+      "views": 168,
       "diggs": 5,
       "collects": 4,
       "comments": 0
@@ -110,7 +110,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/165123636",
       "date": "2026-09-12",
       "excerpt": "本文系统讲解Python while循环的核心原理与实操技巧，强调“初始化、条件判断、变量更新”三步法，避免死循环。结合素数判断与1~10求和两个练习，巩固循环逻辑，并复盘常见错误：缩进问题、%与//混淆、标记变量位置不当。通过原理梳理与代",
-      "views": 261,
+      "views": 262,
       "diggs": 2,
       "collects": 6,
       "comments": 0
