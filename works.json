@@ -3,8 +3,18 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "articles": [
+    {
+      "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
+      "url": "https://blog.csdn.net/2601_96964027/article/details/171863259",
+      "date": "2026-12-04",
+      "excerpt": "最近关注到一个话题：很多听障朋友因为软件设计的不合理，在求职、社交中面临巨大障碍。作为测试人员，我们往往只关注功能是否实现，却忽略了“可用性”。今天，我想跳出常规的测试用例，聊聊无障碍测试，这或许是技术人最温暖的修行。",
+      "views": 172,
+      "diggs": 2,
+      "collects": 4,
+      "comments": 0
+    },
     {
       "title": "软件测试入门 | 一个功能从提测到上线，测试到底在做什么",
       "url": "https://blog.csdn.net/2601_96964027/article/details/171555190",
@@ -20,7 +30,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/171197239",
       "date": "2026-11-22",
       "excerpt": "等价类划分是测试用例设计的基础方法，通过将输入数据分为有效与无效等价类，实现高效覆盖。以密码输入框为例，根据长度（6-16位）和字符类型（仅字母数字）规则，划分为5个等价类，每类选一条代表数据测试。该方法避免重复测试，确保边界与异常场景不遗",
-      "views": 315,
+      "views": 316,
       "diggs": 2,
       "collects": 5,
       "comments": 0
@@ -60,7 +70,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/168877466",
       "date": "2026-10-24",
       "excerpt": "本周开启前端“破冰”之旅，从零开始用HTML搭骨架、CSS美化页面、JavaScript实现交互，并通过TRAE CN与VS Code完成开发。接入博客与数据可视化图表，最终部署至GitHub Pages，获得可访问的个人主页。过程中踩坑不",
-      "views": 255,
+      "views": 256,
       "diggs": 2,
       "collects": 4,
       "comments": 0
@@ -90,7 +100,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166734162",
       "date": "2026-09-27",
       "excerpt": "定义函数print(\"你好\")# 调用函数，执行里面代码hello()例子 2：带一个参数print(f\"name } ，欢迎回来\") greet(\"老李\")name } ，欢迎回来\") greet(\"老李\")",
-      "views": 149,
+      "views": 150,
       "diggs": 5,
       "collects": 5,
       "comments": 0
