@@ -3,14 +3,14 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
       "url": "https://blog.csdn.net/2601_96964027/article/details/171863259",
       "date": "2026-12-04",
       "excerpt": "最近关注到一个话题：很多听障朋友因为软件设计的不合理，在求职、社交中面临巨大障碍。作为测试人员，我们往往只关注功能是否实现，却忽略了“可用性”。今天，我想跳出常规的测试用例，聊聊无障碍测试，这或许是技术人最温暖的修行。",
-      "views": 185,
+      "views": 187,
       "diggs": 2,
       "collects": 4,
       "comments": 0
@@ -100,7 +100,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166734162",
       "date": "2026-09-27",
       "excerpt": "定义函数print(\"你好\")# 调用函数，执行里面代码hello()例子 2：带一个参数print(f\"name } ，欢迎回来\") greet(\"老李\")name } ，欢迎回来\") greet(\"老李\")",
-      "views": 150,
+      "views": 151,
       "diggs": 5,
       "collects": 5,
       "comments": 0
