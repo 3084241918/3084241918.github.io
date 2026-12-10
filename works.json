@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -110,7 +110,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/165739879",
       "date": "2026-09-17",
       "excerpt": "Python 学习笔记 — 列表 list 的增删改查",
-      "views": 58,
+      "views": 59,
       "diggs": 2,
       "collects": 3,
       "comments": 0
