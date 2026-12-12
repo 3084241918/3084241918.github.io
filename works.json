@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -80,7 +80,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/168026652",
       "date": "2026-10-17",
       "excerpt": "本周学习FastAPI，掌握GET与POST接口核心区别：GET通过网址传参，适合公开查询，浏览器可直接访问；POST隐藏参数，更安全且支持大容量数据，需通过/docs测试。重点踩坑：代码修改后必须重启服务，否则无效；POST数据需解析为字",
-      "views": 284,
+      "views": 285,
       "diggs": 4,
       "collects": 9,
       "comments": 0
@@ -100,7 +100,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166734162",
       "date": "2026-09-27",
       "excerpt": "定义函数print(\"你好\")# 调用函数，执行里面代码hello()例子 2：带一个参数print(f\"name } ，欢迎回来\") greet(\"老李\")name } ，欢迎回来\") greet(\"老李\")",
-      "views": 151,
+      "views": 152,
       "diggs": 5,
       "collects": 5,
       "comments": 0
