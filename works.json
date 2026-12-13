@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -100,7 +100,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166734162",
       "date": "2026-09-27",
       "excerpt": "定义函数print(\"你好\")# 调用函数，执行里面代码hello()例子 2：带一个参数print(f\"name } ，欢迎回来\") greet(\"老李\")name } ，欢迎回来\") greet(\"老李\")",
-      "views": 152,
+      "views": 153,
       "diggs": 5,
       "collects": 5,
       "comments": 0
@@ -110,7 +110,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/165739879",
       "date": "2026-09-17",
       "excerpt": "Python 学习笔记 — 列表 list 的增删改查",
-      "views": 61,
+      "views": 62,
       "diggs": 2,
       "collects": 3,
       "comments": 0
@@ -120,7 +120,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/165123636",
       "date": "2026-09-12",
       "excerpt": "本文系统讲解Python while循环的核心原理与实操技巧，强调“初始化、条件判断、变量更新”三步法，避免死循环。结合素数判断与1~10求和两个练习，巩固循环逻辑，并复盘常见错误：缩进问题、%与//混淆、标记变量位置不当。通过原理梳理与代",
-      "views": 264,
+      "views": 266,
       "diggs": 2,
       "collects": 6,
       "comments": 0
