@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -70,7 +70,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/168877466",
       "date": "2026-10-24",
       "excerpt": "本周开启前端“破冰”之旅，从零开始用HTML搭骨架、CSS美化页面、JavaScript实现交互，并通过TRAE CN与VS Code完成开发。接入博客与数据可视化图表，最终部署至GitHub Pages，获得可访问的个人主页。过程中踩坑不",
-      "views": 258,
+      "views": 259,
       "diggs": 2,
       "collects": 4,
       "comments": 0
@@ -90,7 +90,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166833982",
       "date": "2026-09-30",
       "excerpt": "本文系统讲解了Python异常处理的核心概念与实践。通过try-except捕获运行时错误（如ValueError、ZeroDivisionError），避免程序崩溃，提升健壮性。结合else（无错时执行）和finally（无论是否出错都执",
-      "views": 168,
+      "views": 169,
       "diggs": 5,
       "collects": 4,
       "comments": 0
@@ -110,7 +110,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/165739879",
       "date": "2026-09-17",
       "excerpt": "Python 学习笔记 — 列表 list 的增删改查",
-      "views": 62,
+      "views": 65,
       "diggs": 2,
       "collects": 3,
       "comments": 0
