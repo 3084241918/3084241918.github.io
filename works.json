@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -20,7 +20,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/171555190",
       "date": "2026-11-28",
       "excerpt": "本文系统讲解测试流程的落地应用，强调流程不是形式主义，而是通过七步闭环（需求评审、提测、冒烟、执行用例、提交缺陷、回归验证、验收上线）确保每一步有明确产出物，如疑问清单、提测单、缺陷单、测试报告等，实现可追溯、可复盘。指出新手常见误区：范围",
-      "views": 81,
+      "views": 82,
       "diggs": 1,
       "collects": 3,
       "comments": 0
@@ -110,7 +110,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/165739879",
       "date": "2026-09-17",
       "excerpt": "Python 学习笔记 — 列表 list 的增删改查",
-      "views": 66,
+      "views": 67,
       "diggs": 2,
       "collects": 3,
       "comments": 0
