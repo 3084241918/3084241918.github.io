@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -20,7 +20,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/171555190",
       "date": "2026-11-28",
       "excerpt": "本文系统讲解测试流程的落地应用，强调流程不是形式主义，而是通过七步闭环（需求评审、提测、冒烟、执行用例、提交缺陷、回归验证、验收上线）确保每一步有明确产出物，如疑问清单、提测单、缺陷单、测试报告等，实现可追溯、可复盘。指出新手常见误区：范围",
-      "views": 82,
+      "views": 83,
       "diggs": 1,
       "collects": 3,
       "comments": 0
@@ -70,7 +70,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/168877466",
       "date": "2026-10-24",
       "excerpt": "本周开启前端“破冰”之旅，从零开始用HTML搭骨架、CSS美化页面、JavaScript实现交互，并通过TRAE CN与VS Code完成开发。接入博客与数据可视化图表，最终部署至GitHub Pages，获得可访问的个人主页。过程中踩坑不",
-      "views": 259,
+      "views": 261,
       "diggs": 2,
       "collects": 4,
       "comments": 0
