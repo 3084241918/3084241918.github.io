@@ -3,7 +3,7 @@
     "name": "晴天遇见枫",
     "url": "https://blog.csdn.net/2601_96964027?type=blog"
   },
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "articles": [
     {
       "title": "技术也有温度：从“无声世界”的困境，聊聊软件测试中的无障碍测试",
@@ -90,7 +90,7 @@
       "url": "https://blog.csdn.net/2601_96964027/article/details/166833982",
       "date": "2026-09-30",
       "excerpt": "本文系统讲解了Python异常处理的核心概念与实践。通过try-except捕获运行时错误（如ValueError、ZeroDivisionError），避免程序崩溃，提升健壮性。结合else（无错时执行）和finally（无论是否出错都执",
-      "views": 169,
+      "views": 170,
       "diggs": 5,
       "collects": 4,
       "comments": 0
